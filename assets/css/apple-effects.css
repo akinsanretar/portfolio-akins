@@ -1,0 +1,124 @@
+/* ==========================================================
+   Effets de défilement façon Apple — additif
+   Tout est conditionné par html.fx (ajouté en <head>) :
+   sans JS, la page reste entièrement visible.
+   ========================================================== */
+
+html.fx { scroll-padding-top: 6rem; }
+
+/* Barre de progression de lecture */
+.fx-progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 100%;
+  background: #111215; transform-origin: 0 50%; transform: scaleX(0);
+  z-index: 60; pointer-events: none; will-change: transform;
+}
+
+/* Navbar : verre dépoli + masquage au scroll vers le bas */
+html.fx .floating-navbar {
+  transition: transform .5s cubic-bezier(.22,1,.36,1), background-color .4s, box-shadow .4s, backdrop-filter .4s;
+}
+html.fx .floating-navbar.is-scrolled {
+  background: rgba(255,255,255,.72);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+html.fx .floating-navbar.is-hidden { transform: translateY(-140%); }
+
+/* Hero piloté par le scroll (valeurs mises à jour en JS via variables) */
+html.fx .giant-name {
+  transform: scale(var(--hero-name-scale, 1));
+  opacity: var(--hero-name-opacity, .95);
+  will-change: transform, opacity;
+}
+html.fx #profil img[src*="cutout"] {
+  transform: translate3d(0, var(--hero-img-y, 0px), 0) scale(var(--hero-img-scale, 1));
+  will-change: transform;
+}
+
+/* Apparition : fondu + montée + léger flou, une seule fois */
+html.fx [data-fx] {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 1s cubic-bezier(.22,1,.36,1),
+    transform 1.1s cubic-bezier(.22,1,.36,1);
+  transition-delay: var(--fx-delay, 0ms);
+  will-change: opacity, transform;
+}
+html.fx [data-fx="left"]  { transform: translate3d(-28px, 0, 0); }
+html.fx [data-fx="right"] { transform: translate3d(28px, 0, 0); }
+html.fx [data-fx].is-in {
+  opacity: 1; transform: none; filter: none; will-change: auto;
+}
+
+/* Titre « scrub » : les mots s'allument au fil du scroll */
+.fx-word { opacity: .18; transition: opacity .25s linear; }
+.fx-word.on { opacity: 1; }
+
+/* Cartes : relief au survol, valeurs communes définies dans style.css (--card-*).
+   Ces règles plus précises passent devant l'animation d'apparition ([data-fx]). */
+html.fx .editorial-card {
+  transition:
+    opacity 1s cubic-bezier(.22,1,.36,1),
+    transform var(--card-duration) var(--card-ease),
+    box-shadow var(--card-duration) var(--card-ease),
+    border-color var(--card-duration) var(--card-ease);
+}
+@media (hover: hover) {
+  html.fx .editorial-card:hover {
+    transform: var(--card-lift);
+    border-color: var(--card-border-hover);
+    box-shadow: var(--card-shadow-hover);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html.fx .editorial-card:hover { transform: none; }
+}
+
+/* Modale : ouverture façon « zoom » */
+#project-modal { transition: background-color .4s; }
+#project-modal:not(.hidden) > div { animation: fx-modal-in .55s cubic-bezier(.22,1,.36,1) both; }
+@keyframes fx-modal-in {
+  from { opacity: 0; transform: translateY(40px) scale(.94); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* Accessibilité : on coupe tout si l'utilisateur le demande */
+@media (prefers-reduced-motion: reduce) {
+  html.fx [data-fx] { opacity: 1; transform: none; transition: none; }
+  html.fx .giant-name, html.fx #profil img[src*="cutout"] { transform: none; opacity: .95; }
+  .fx-word { opacity: 1; }
+  .fx-progress { display: none; }
+  #project-modal:not(.hidden) > div { animation: none; }
+}
+
+/* ==========================================================
+   V2 — effets plus modernes
+   ========================================================== */
+
+/* Nom du hero : les lettres montent une à une depuis un masque */
+.fx-chw { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .08em; }
+.fx-sp  { display: inline-block; width: .28em; }
+.fx-ch  {
+  display: inline-block; transform: translateY(110%) rotate(6deg); opacity: 0;
+  animation: fx-ch-in 1.1s cubic-bezier(.16,1,.3,1) forwards;
+  animation-delay: calc(var(--i) * 55ms + 150ms);
+}
+@keyframes fx-ch-in { to { transform: none; opacity: 1; } }
+
+/* Bandeau défilant */
+.fx-marquee { background: #111215; color: #fff; overflow: hidden; padding: 20px 0; }
+.fx-track {
+  display: flex; gap: 3rem; width: max-content; animation: fx-marq 60s linear infinite;
+  font-family: "Bebas Neue", Impact, sans-serif; font-size: clamp(26px, 3.6vw, 44px);
+  letter-spacing: .04em; white-space: nowrap;
+}
+.fx-track span:nth-child(even) { opacity: .3; }
+.fx-marquee:hover .fx-track { animation-play-state: paused; }
+@keyframes fx-marq { to { transform: translateX(-50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-ch { animation: none; transform: none; opacity: 1; }
+  .fx-track { animation: none; }
+}

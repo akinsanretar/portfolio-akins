@@ -1,0 +1,12 @@
+{
+  "name": "portfolio-akins",
+  "private": true,
+  "description": "Portfolio d'Akins ANRETAR — outils de construction (le site publié reste 100 % statique)",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i assets/css/tailwind.src.css -o assets/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -c tailwind.config.js -i assets/css/tailwind.src.css -o assets/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
