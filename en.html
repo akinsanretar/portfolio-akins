@@ -68,11 +68,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261129e">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261203a">
   <link rel="stylesheet" href="assets/css/apple-effects.css?v=20261129b">
   <link rel="stylesheet" href="assets/css/doc-stack.css?v=20261115a">
   <link rel="stylesheet" href="assets/css/interests.css?v=20261129e">
-  <link rel="stylesheet" href="assets/css/train-cover.css?v=20261115a">
+  <link rel="stylesheet" href="assets/css/train-cover.css?v=20261203b">
   <!-- Tailwind compilé (npm run build:css) : chargé en dernier, comme l'ancien CDN -->
   <link rel="stylesheet" href="assets/css/tailwind.css?v=20261129b">
 </head>
@@ -465,6 +465,15 @@
               <img loading="lazy" decoding="async" src="assets/images/ouigo/logo_sncf_voyageurs.webp" width="2000" height="1392" alt="SNCF Voyageurs" class="train-cover-sncf">
             </div>
 
+            <!-- Dans la presse : lien direct vers l'article (le clic n'ouvre pas la fiche de la carte) -->
+            <a href="https://blog.smart-tribune.com/fr/assistant-ia-ouigo-vincent" target="_blank" rel="noopener noreferrer"
+              onclick="event.stopPropagation()" onkeydown="event.stopPropagation()"
+              class="press-badge" aria-label="In the press: Smart Tribune article on the OUIGO virtual assistant (in French)">
+              <i data-lucide="newspaper" class="w-3.5 h-3.5"></i>
+              <span>In the press</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+            </a>
+
             <div class="train-cover-caption">
               <span class="train-cover-kicker">Customer relations · AI virtual assistant</span>
               <span class="train-cover-title">Passenger self-service</span>
@@ -482,18 +491,6 @@
             </div>
           </div>
 
-          <!-- Dans la presse : lien direct vers l'article (le clic n'ouvre pas la fiche de la carte) -->
-          <a href="https://blog.smart-tribune.com/fr/assistant-ia-ouigo-vincent" target="_blank" rel="noopener noreferrer"
-            onclick="event.stopPropagation()" onkeydown="event.stopPropagation()"
-            class="press-mention block mb-4 p-4 rounded-xl bg-white border border-gray-200 border-l-4 border-l-black hover:border-black transition">
-            <span class="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-widest text-gray-500 mb-2">
-              <i data-lucide="newspaper" class="w-3.5 h-3.5"></i>
-              In the press · Smart Tribune, December 2026
-            </span>
-            <span class="block serif italic text-lg leading-snug text-black">« Vincent is a bit like a member of the team. He had to be like us. »</span>
-            <span class="block text-xs text-gray-600 mt-2">Akins Anretar, quoted in the article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été » (in French)</span>
-            <span class="inline-flex items-center gap-1 text-xs font-bold text-black mt-2">Read the article <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></span>
-          </a>
         </div>
 
         <div class="pt-4 border-t border-gray-100 flex items-center justify-between text-xs font-bold text-black">
@@ -1084,7 +1081,7 @@
             </div>
 
             <blockquote class="quote-serif mb-5">
-              « Serious, diligent and curious, Akins has fitted in well with the team. […] His initiative and his ability to handle several files at once are particularly appreciated. »
+              « Serious, diligent and curious, Akins has fitted in well with the team. […] His initiative and his ability to handle several files at once are particularly appreciated. »
             </blockquote>
           </div>
 
@@ -1136,7 +1133,7 @@
             </div>
 
             <blockquote class="quote-serif mb-5">
-              « Throughout this internship he showed admirable professionalism and rigour. […] Akins is a high-quality team member who […] will quickly bring real added value. »
+              « Throughout this internship he showed admirable professionalism and rigour. […] Akins is a high-quality team member who […] will quickly bring real added value. »
             </blockquote>
           </div>
 
@@ -1195,7 +1192,7 @@
             </div>
 
             <blockquote class="quote-serif mb-5">
-              « Very committed and serious. Fitted in well with the team. »
+              « Very committed and serious. Fitted in well with the team. »
             </blockquote>
           </div>
 
@@ -1340,8 +1337,8 @@
       <div class="editorial-card interest-card overflow-hidden flex flex-col" data-interest="lecture"
         role="button" tabindex="0" aria-label="Explore the Reading world">
         <div class="photo-slideshow" aria-label="Photos: reading">
-          <img src="assets/images/interets/lecture_dostoievski.webp" width="900" height="1200" alt="The book « La beauté sauvera le monde » (Beauty Will Save the World) by Fyodor Dostoevsky" loading="lazy">
-          <img src="assets/images/interets/lecture_schopenhauer.webp" width="900" height="1200" alt="The book « L’art de se connaître soi-même » (The Art of Knowing Yourself) by Arthur Schopenhauer" loading="lazy">
+          <img src="assets/images/interets/lecture_dostoievski.webp" width="900" height="1200" alt="The book « La beauté sauvera le monde » (Beauty Will Save the World) by Fyodor Dostoevsky" loading="lazy">
+          <img src="assets/images/interets/lecture_schopenhauer.webp" width="900" height="1200" alt="The book « L’art de se connaître soi-même » (The Art of Knowing Yourself) by Arthur Schopenhauer" loading="lazy">
         </div>
         <div class="p-6 sm:p-7">
           <div class="flex items-center gap-2.5 mb-2">
@@ -1503,14 +1500,14 @@
 
   <!-- Main JavaScript File -->
   <script src="assets/js/image-sizes.js?v=20261129c"></script>
-  <script src="assets/js/i18n-en.js?v=20261203a"></script>
+  <script src="assets/js/i18n-en.js?v=20261203d"></script>
   <script src="assets/js/train-cover.js?v=20261115a"></script>
-  <script src="assets/js/main.js?v=20261203a"></script>
+  <script src="assets/js/main.js?v=20261203c"></script>
   <script src="assets/js/apple-effects.js?v=20261115a"></script>
-  <script src="assets/js/doc-stack.js?v=20261129a"></script>
+  <script src="assets/js/doc-stack.js?v=20261203a"></script>
   <script src="assets/js/photo-slideshow.js?v=20261115a"></script>
-  <script src="assets/js/linkedin-feed.js?v=20261129a"></script>
-  <script src="assets/js/interests.js?v=20261129g"></script>
+  <script src="assets/js/linkedin-feed.js?v=20261203c"></script>
+  <script src="assets/js/interests.js?v=20261203a"></script>
   <script src="assets/js/nav-active.js?v=20261129a"></script>
 
   <script>

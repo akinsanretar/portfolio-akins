@@ -51,8 +51,8 @@ window.I18N_EN = {
       press: {
         url: "https://blog.smart-tribune.com/fr/assistant-ia-ouigo-vincent",
         source: "In the press · Smart Tribune, December 2026",
-        quote: "« Vincent is a bit like a member of the team. He had to be like us. »",
-        credit: "Akins Anretar, quoted in the article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été » (in French)",
+        quote: "« Vincent is a bit like a member of the team. He had to be like us. »",
+        credit: "Akins Anretar, quoted in the article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été » (in French)",
         cta: "Read the article"
       },
       title: "Managing the AI Virtual Assistant Project",
@@ -202,6 +202,18 @@ window.I18N_EN = {
 
   linkedin: [
     {
+      date: "December 2026",
+      titre: "Vincent, a shared source of pride",
+      texte: "Smart Tribune looks back on Vincent's summer, OUIGO's AI assistant: three times more requests and satisfaction up 9 points. Thank you to the OUIGO and Smart Tribune teams for a great collaboration.",
+      alt: "Vincent, OUIGO's virtual assistant, answering a passenger"
+    },
+    {
+      date: "December 2026",
+      titre: "My new portfolio",
+      texte: "From the website I built during my Bachelor's to a custom-made portfolio: the journey that led me to OUIGO. One conviction: the value of an innovation is measured by how teams take ownership of it.",
+      alt: "Preview of Akins Anretar's portfolio"
+    },
+    {
       date: "October 2026",
       titre: "AI in customer relations",
       texte: "At the Maison des Centraliens, presentation of Smart Tribune's study on the impact of AI on customer relations. Key takeaway: AI governance must be part of the company's overall strategy.",
@@ -244,7 +256,7 @@ window.I18N_EN = {
     sportStat1: "6 years old",
     sportStat1Text: "when I started football",
     sportStat2Text: "values: determination, discipline, competition",
-    sportQuote: "« Sport seeks out fear to master it, fatigue to overcome it, difficulty to conquer it. »",
+    sportQuote: "« Sport seeks out fear to master it, fatigue to overcome it, difficulty to conquer it. »",
     voyageTitle: "Travel journal",
     voyageLead: "Discovering new landscapes and new ways of life to broaden my horizons and recharge.",
     mapLoading: "Loading the map…",
@@ -255,13 +267,13 @@ window.I18N_EN = {
     legendDest: "Destinations",
     voyageP1: "Travelling is something I particularly love. Discovering new landscapes and new ways of life broadens my horizons and helps me recharge.",
     voyageP2: "The place where I recharge most often is <strong>Martinique</strong>. Coming from this island, I cannot help but be dazzled by a land I deeply love: its wild, heavenly and mountainous landscapes make it one of the most beautiful islands in the world. And I am not exaggerating! Despite its flaws, I never stop loving it.",
-    voyageQuote: "« What a magnificent island! »",
+    voyageQuote: "« What a magnificent island! »",
     lectureTitle: "Reading",
-    lectureQuote: "« Reading feeds the soul, as bread feeds the body. »",
+    lectureQuote: "« Reading feeds the soul, as bread feeds the body. »",
     lectureP1: "Reading lets me escape and reflect on life. Reflection is a process that invites us to question ourselves and to look at the world in a new way.",
     lectureP2: "Reading soothes my soul, relaxes me and broadens my knowledge, in a world where knowledge is sometimes considered useless. To me, it is quite the opposite!",
-    bookAlt: "The book « La beauté sauvera le monde » (Beauty Will Save the World) by Fyodor Dostoevsky",
-    bookAlt2: "The book « L’art de se connaître soi-même » (The Art of Knowing Yourself) by Arthur Schopenhauer",
+    bookAlt: "The book « La beauté sauvera le monde » (Beauty Will Save the World) by Fyodor Dostoevsky",
+    bookAlt2: "The book « L’art de se connaître soi-même » (The Art of Knowing Yourself) by Arthur Schopenhauer",
     photoSoon: "Photo coming soon",
     photoPrev: "Previous photo",
     photoNext: "Next photo",
@@ -307,7 +319,7 @@ window.I18N_EN = {
         "Platform at London Paddington station",
         "Train at a platform in a London station",
         "Supporters outside the Chelsea stadium",
-        "The « Welcome to The Shed Wall » mural at Chelsea Football Club"
+        "The « Welcome to The Shed Wall » mural at Chelsea Football Club"
       ]
     },
     goteborg: { name: "Gothenburg", country: "Sweden", caption: "A sports trip around the city's stadiums, including the Bravida Arena (2019)." }

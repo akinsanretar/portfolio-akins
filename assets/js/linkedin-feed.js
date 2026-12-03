@@ -4,11 +4,29 @@
  * Cartes statiques : les intégrations LinkedIn affichaient une bannière de cookies
  * à la place des posts. Chaque carte renvoie vers le post original.
  *
- * ✏️ Pour ajouter un post : sur LinkedIn, ouvre le post → « … » → « Copier le lien du post »,
+ * ✏️ Pour ajouter un post : sur LinkedIn, ouvre le post → « … » → « Copier le lien du post »,
  * puis ajoute une entrée ci-dessous (le plus récent en premier), avec une photo
  * dans assets/images/linkedin/ (environ 800 px de large).
+ * Option entiere: true : l'image est affichée en entier (sur un fond flou) au lieu d'être recadrée.
  */
 const LINKEDIN_POSTS = [
+  {
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7534160778590097408/",
+    date: "Décembre 2026",
+    titre: "Vincent, une fierté collective",
+    texte: "Smart Tribune revient sur l'été de Vincent, l'assistant IA de OUIGO : un volume de demandes multiplié par trois et +9 points de satisfaction. Merci aux équipes OUIGO et Smart Tribune pour cette belle collaboration.",
+    image: "assets/images/ouigo/video_ouigo_apercu.webp",
+    alt: "Vincent, l'assistant virtuel de OUIGO, répond à un voyageur"
+  },
+  {
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7533432430595342336/",
+    date: "Décembre 2026",
+    titre: "Mon nouveau portfolio",
+    texte: "Du site créé pendant mon BUT GEA à un portfolio conçu sur mesure : le chemin parcouru jusqu'à OUIGO. Une conviction : la valeur d'une innovation se mesure à la manière dont les équipes se l'approprient.",
+    image: "assets/images/og-image.jpg",
+    alt: "Aperçu du portfolio d'Akins Anretar",
+    entiere: true
+  },
   {
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7516022702487302146/",
     date: "Octobre 2026",
@@ -60,7 +78,7 @@ const LINKEDIN_PROFILE = "https://www.linkedin.com/in/akins-anretar/recent-activ
   function postCard(p) {
     return `
       <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="linkedin-slide linkedin-post group">
-        <span class="linkedin-post-media${p.logo ? ' linkedin-post-media--logo' : ''}">
+        <span class="linkedin-post-media${p.logo ? ' linkedin-post-media--logo' : ''}${p.entiere ? ' linkedin-post-media--entiere' : ''}"${p.entiere ? ` style="--media-bg: url('${new URL(p.image, location.href).href}')"` : ''}>
           <img src="${p.image}"${imgSize(p.image)} alt="${p.alt}" loading="lazy" decoding="async">
         </span>
         <span class="linkedin-post-body">

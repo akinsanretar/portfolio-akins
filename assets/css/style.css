@@ -366,6 +366,16 @@ body {
 .linkedin-post-media--logo { background: #FFFFFF; padding: 28px; border-bottom: 1px solid rgba(17, 18, 21, 0.06); }
 .linkedin-post-media--logo img { object-fit: contain; }
 .linkedin-post:hover .linkedin-post-media--logo img { transform: none; }
+/* Image affichée en entière (option « entiere » de linkedin-feed.js), sur un fond flou de la même image */
+.linkedin-post-media--entiere { position: relative; }
+.linkedin-post-media--entiere::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: var(--media-bg) center / cover no-repeat;
+  filter: blur(18px) brightness(0.8);
+}
+.linkedin-post-media--entiere img { position: relative; object-fit: contain; }
 .linkedin-post-body {
   display: flex;
   flex-direction: column;

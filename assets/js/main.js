@@ -17,8 +17,8 @@ const projectsData = [
     press: {
       url: "https://blog.smart-tribune.com/fr/assistant-ia-ouigo-vincent",
       source: "Dans la presse · Smart Tribune, décembre 2026",
-      quote: "« Vincent, c'est un peu un membre de l'équipe. Il fallait qu'il nous ressemble. »",
-      credit: "Akins Anretar, cité dans l'article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été »",
+      quote: "« Vincent, c'est un peu un membre de l'équipe. Il fallait qu'il nous ressemble. »",
+      credit: "Akins Anretar, cité dans l'article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été »",
       cta: "Lire l'article"
     },
     title: "Pilotage du Projet d'Assistant Virtuel IA",
@@ -503,7 +503,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 
-// Vidéos YouTube « au clic » : on n'affiche d'abord qu'une image d'aperçu ; le lecteur YouTube
+// Vidéos YouTube « au clic » : on n'affiche d'abord qu'une image d'aperçu ; le lecteur YouTube
 // (lourd) n'est chargé que si le visiteur lance la vidéo.
 document.addEventListener("click", (e) => {
   const btn = e.target.closest("[data-youtube]");

@@ -46,7 +46,7 @@ RAW = [
     ('<p class="footer-motto">Toute victoire<br><em>s\'élabore.</em></p>',
      '<p class="footer-motto">Every victory<br><em>is built.</em></p>'),
     ('Changement</strong> à l\'<strong', 'Changement</strong> at <strong'),
-    # Paragraphe « Mon parcours »
+    # Paragraphe « Mon parcours »
     ('            Mon parcours m’a permis de faire mes preuves dans deux environnements complémentaires. Au sein du groupe SNCF, chez\n            <strong class="text-black">SNCF Optim’services</strong> puis <strong class="text-black">OUIGO</strong>, j’ai\n            contribué au pilotage de projets d’IA conversationnelle et à leur adoption par les équipes, dans des\n            organisations exigeantes, complexes et en constante évolution. Au <strong class="text-black">Conseil régional\n            d’Île-de-France</strong>, j’ai travaillé avec les mairies, les partenaires sportifs et des athlètes de haut\n            niveau, en participant au déploiement de la Semaine Olympique et Paralympique dans le cadre de\n            <strong class="text-black">Paris 2024</strong>.\n',
      '            My background has allowed me to prove myself in two complementary environments. Within the SNCF Group, at\n            <strong class="text-black">SNCF Optim’services</strong> and then <strong class="text-black">OUIGO</strong>, I have\n            helped manage conversational AI projects and their adoption by teams, in demanding, complex and constantly\n            changing organisations. At the <strong class="text-black">Île-de-France Regional Council</strong>, I worked\n            with town halls, sports partners and elite athletes, taking part in the roll-out of Olympic and Paralympic\n            Week as part of <strong class="text-black">Paris 2024</strong>.\n'),
     # Liens e-mail
@@ -113,12 +113,8 @@ TEXTS = {
     "TGV OUIGO bleu à deux étages roulant dans la campagne": "Blue double-decker OUIGO TGV running through the countryside",
     "Relation client · Assistant virtuel IA": "Customer relations · AI virtual assistant",
     "Selfcare voyageur": "Passenger self-service",
-    "Dans la presse · Smart Tribune, décembre 2026": "In the press · Smart Tribune, December 2026",
-    "« Vincent, c'est un peu un membre de l'équipe. Il fallait qu'il nous ressemble. »":
-        "« Vincent is a bit like a member of the team. He had to be like us. »",
-    "Akins Anretar, cité dans l'article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été »":
-        "Akins Anretar, quoted in the article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été » (in French)",
-    "Lire l'article": "Read the article",
+    "Dans la presse": "In the press",
+    "Dans la presse : article de Smart Tribune sur l'assistant virtuel OUIGO": "In the press: Smart Tribune article on the OUIGO virtual assistant (in French)",
     "Aujourd’hui, chez OUIGO, je pilote l’assistant virtuel IA, de ses premiers pas jusqu’à son déploiement dans le tunnel d’achat, sur le web et l’application.":
         "Today, at OUIGO, I manage the AI virtual assistant, from its first steps to its roll-out in the booking journey, on the website and the app.",
     "Depuis septembre 2025, je pilote l’assistant virtuel IA de OUIGO, de ses premiers pas jusqu’à son déploiement dans le tunnel d’achat, sur le web et l’application. Un projet qui accompagne l’entrée de la relation client OUIGO dans l’ère de l’IA.":
@@ -247,8 +243,8 @@ TEXTS = {
     "Julie VIDAL · Directrice du CSP Déplacements Professionnels": "Julie VIDAL · Director, Business Travel Shared Services Centre",
     "Agrandir : Lettre de recommandation": "Enlarge: Recommendation letter",
     "Lettre de recommandation SNCF Optim'services": "SNCF Optim'services recommendation letter",
-    "« Sérieux, appliqué et curieux, Akins s'est bien intégré à l'équipe. […] Son sens de l'initiative et sa capacité à gérer plusieurs dossiers en parallèle sont particulièrement appréciés. »":
-        "« Serious, diligent and curious, Akins has fitted in well with the team. […] His initiative and his ability to handle several files at once are particularly appreciated. »",
+    "« Sérieux, appliqué et curieux, Akins s'est bien intégré à l'équipe. […] Son sens de l'initiative et sa capacité à gérer plusieurs dossiers en parallèle sont particulièrement appréciés. »":
+        "« Serious, diligent and curious, Akins has fitted in well with the team. […] His initiative and his ability to handle several files at once are particularly appreciated. »",
     "Directrice du CSP Déplacements Professionnels": "Director, Business Travel Shared Services Centre",
     "Alternance 2024 – 2025 · PDF": "Work-study 2024 – 2025 · PDF (in French)",
     "Documents Région Île-de-France": "Île-de-France Region documents",
@@ -258,8 +254,8 @@ TEXTS = {
     "29 mai 2024 · Bureau des Représentations": "29 May 2024 · Representation Office",
     "Agrandir : Fiche d'appréciation de stage": "Enlarge: Internship evaluation",
     "Fiche d'appréciation de stage Région Île-de-France": "Île-de-France Region internship evaluation",
-    "« Tout au long de ce stage il a fait preuve d'un professionnalisme et d'une rigueur admirable. […] Akins est un élément de qualité qui […] apportera rapidement une vraie plus-value. »":
-        "« Throughout this internship he showed admirable professionalism and rigour. […] Akins is a high-quality team member who […] will quickly bring real added value. »",
+    "« Tout au long de ce stage il a fait preuve d'un professionnalisme et d'une rigueur admirable. […] Akins est un élément de qualité qui […] apportera rapidement une vraie plus-value. »":
+        "« Throughout this internship he showed admirable professionalism and rigour. […] Akins is a high-quality team member who […] will quickly bring real added value. »",
     "Vice-Président chargé des Sports et des JOP": "Vice-President for Sport and the Olympic Games",
     "10 juillet 2024 · Patrick KARAM · PDF": "10 July 2024 · Patrick KARAM · PDF (in French)",
     "29 mai 2024 · Bureau des Représentations · PDF": "29 May 2024 · Representation Office · PDF (in French)",
@@ -267,7 +263,7 @@ TEXTS = {
     "Documents Agorex Expertise": "Agorex Expertise documents",
     "17 mai 2023 · Stéphane DUBOIS": "17 May 2023 · Stéphane DUBOIS",
     "Fiche d'appréciation de stage Agorex Expertise": "Agorex Expertise internship evaluation",
-    "« Très investi et sérieux. Bonne intégration au sein de l'équipe. »": "« Very committed and serious. Fitted in well with the team. »",
+    "« Très investi et sérieux. Bonne intégration au sein de l'équipe. »": "« Very committed and serious. Fitted in well with the team. »",
     "Responsable juridique & administrative": "Legal & Administrative Manager",
     "17 mai 2023 · Stage BUT GEA · PDF": "17 May 2023 · Bachelor's internship · PDF (in French)",
     "Plus de recommandations": "More recommendations",
@@ -307,8 +303,8 @@ TEXTS = {
         "Discovering new landscapes and other cultures. I come from Martinique, and that is where I most often go to recharge.",
     "Découvrir l'univers Lecture": "Explore the Reading world",
     "Photos : lecture": "Photos: reading",
-    "Le livre « La beauté sauvera le monde », de Fiodor Dostoïevski": "The book « La beauté sauvera le monde » (Beauty Will Save the World) by Fyodor Dostoevsky",
-    "Le livre « L’art de se connaître soi-même », d’Arthur Schopenhauer": "The book « L’art de se connaître soi-même » (The Art of Knowing Yourself) by Arthur Schopenhauer",
+    "Le livre « La beauté sauvera le monde », de Fiodor Dostoïevski": "The book « La beauté sauvera le monde » (Beauty Will Save the World) by Fyodor Dostoevsky",
+    "Le livre « L’art de se connaître soi-même », d’Arthur Schopenhauer": "The book « L’art de se connaître soi-même » (The Art of Knowing Yourself) by Arthur Schopenhauer",
     "Lecture": "Reading",
     "Lire pour m'évader, prendre du recul et remettre en question ma vision du monde.": "Reading to escape, step back and question how I see the world.",
 

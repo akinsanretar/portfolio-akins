@@ -1,5 +1,5 @@
 /**
- * CENTRES D'INTÉRÊT — chaque carte ouvre son propre « univers »
+ * CENTRES D'INTÉRÊT — chaque carte ouvre son propre « univers »
  * Sport (stade de nuit), Voyage (carnet + carte du monde), Lecture (papier, serif).
  * Les textes reprennent ceux de l'ancien portfolio Weebly.
  */
@@ -23,7 +23,7 @@
     sportStat1: "6 ans",
     sportStat1Text: "mes débuts au football",
     sportStat2Text: "valeurs : détermination, discipline, compétition",
-    sportQuote: "« Le sport va chercher la peur pour la dominer, la fatigue pour en triompher, la difficulté pour la vaincre. »",
+    sportQuote: "« Le sport va chercher la peur pour la dominer, la fatigue pour en triompher, la difficulté pour la vaincre. »",
     voyageTitle: "Carnet de voyage",
     voyageLead: "Découvrir de nouveaux paysages et de nouvelles mœurs pour\n            enrichir ma culture et me ressourcer.",
     mapLoading: "Chargement de la carte…",
@@ -32,15 +32,15 @@
     legendDest: "Destinations",
     voyageP1: "Voyager est quelque chose que j'affectionne particulièrement. Découvrir de nouveaux paysages et de\n                nouvelles mœurs enrichit ma culture et me permet de me ressourcer.",
     voyageP2: "L'endroit où je me ressource le plus souvent est la <strong>Martinique</strong>. Originaire de cette\n                île, je ne peux qu'être ébloui par ce territoire que j'aime profondément : ses paysages sauvages,\n                paradisiaques et montagneux en font l'une des plus belles îles au monde. Et je n'exagère pas !\n                Malgré ses défauts, je ne cesse de l'aimer.",
-    voyageQuote: "« Quelle magnifique île ! »",
+    voyageQuote: "« Quelle magnifique île ! »",
     lectureTitle: "Lecture",
-    lectureQuote: "« La lecture nourrit l'âme, comme le pain nourrit le corps. »",
+    lectureQuote: "« La lecture nourrit l'âme, comme le pain nourrit le corps. »",
     lectureP1: "Lire me permet de m'évader et de réfléchir à la vie. La réflexion est un processus qui invite à se\n                remettre en question et à porter un nouveau regard sur le monde.",
     lectureP2: "La lecture apaise mon âme, me détend et enrichit mes connaissances, dans un monde où la connaissance\n                est parfois jugée inutile. Pour moi, c'est tout le contraire !",
     mapOffline: "Carte indisponible hors connexion.",
     mapLabel: "Carte des destinations : Martinique, Madrid, Londres et Göteborg",
-    bookAlt: "Le livre « La beauté sauvera le monde », de Fiodor Dostoïevski",
-    bookAlt2: "Le livre « L’art de se connaître soi-même », d’Arthur Schopenhauer",
+    bookAlt: "Le livre « La beauté sauvera le monde », de Fiodor Dostoïevski",
+    bookAlt2: "Le livre « L’art de se connaître soi-même », d’Arthur Schopenhauer",
     photoSoon: "Photo à venir",
     photoPrev: "Photo précédente",
     photoNext: "Photo suivante",
@@ -112,7 +112,7 @@
         "Quai de la gare de London Paddington",
         "Train à quai dans une gare londonienne",
         "Supporters devant le stade de Chelsea",
-        "Le mur « Welcome to The Shed Wall » du Chelsea Football Club"
+        "Le mur « Welcome to The Shed Wall » du Chelsea Football Club"
       ]
     },
     {
