@@ -48,6 +48,13 @@ window.I18N_EN = {
         belowResults: true,
         title: "Presentation of the OUIGO AI virtual assistant project (in French)"
       },
+      press: {
+        url: "https://blog.smart-tribune.com/fr/assistant-ia-ouigo-vincent",
+        source: "In the press · Smart Tribune, December 2026",
+        quote: "« Vincent is a bit like a member of the team. He had to be like us. »",
+        credit: "Akins Anretar, quoted in the article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été » (in French)",
+        cta: "Read the article"
+      },
       title: "Managing the AI Virtual Assistant Project",
       role: "Customer Relations Officer",
       company: "OUIGO (SNCF Voyageurs)",

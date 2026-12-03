@@ -14,6 +14,13 @@ const projectsData = [
       belowResults: true,
       title: "Présentation du projet d'assistant virtuel IA de OUIGO"
     },
+    press: {
+      url: "https://blog.smart-tribune.com/fr/assistant-ia-ouigo-vincent",
+      source: "Dans la presse · Smart Tribune, décembre 2026",
+      quote: "« Vincent, c'est un peu un membre de l'équipe. Il fallait qu'il nous ressemble. »",
+      credit: "Akins Anretar, cité dans l'article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été »",
+      cta: "Lire l'article"
+    },
     title: "Pilotage du Projet d'Assistant Virtuel IA",
     role: "Chargé de la relation client",
     company: "OUIGO (SNCF Voyageurs)",
@@ -311,6 +318,18 @@ window.openProjectModal = function (projectId) {
       </div>
 
       ${proj.video && proj.video.belowResults ? videoBlock(proj) : ""}
+
+      ${proj.press ? `
+      <!-- Dans la presse -->
+      <a href="${proj.press.url}" target="_blank" rel="noopener noreferrer"
+        class="press-mention block p-5 rounded-2xl bg-white border border-gray-200 border-l-4 border-l-black hover:border-black transition">
+        <span class="flex items-center gap-2 text-[10px] font-semibold uppercase tracking-widest text-gray-500 mb-2">
+          <i data-lucide="newspaper" class="w-3.5 h-3.5"></i>${proj.press.source}
+        </span>
+        <span class="block serif italic text-xl leading-snug text-black">${proj.press.quote}</span>
+        <span class="block text-xs text-gray-600 mt-2">${proj.press.credit}</span>
+        <span class="inline-flex items-center gap-1 text-xs font-bold text-black mt-3">${proj.press.cta} <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></span>
+      </a>` : ""}
 
       <!-- Livrables Majeurs -->
       <div>

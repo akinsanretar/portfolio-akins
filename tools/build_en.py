@@ -113,6 +113,12 @@ TEXTS = {
     "TGV OUIGO bleu à deux étages roulant dans la campagne": "Blue double-decker OUIGO TGV running through the countryside",
     "Relation client · Assistant virtuel IA": "Customer relations · AI virtual assistant",
     "Selfcare voyageur": "Passenger self-service",
+    "Dans la presse · Smart Tribune, décembre 2026": "In the press · Smart Tribune, December 2026",
+    "« Vincent, c'est un peu un membre de l'équipe. Il fallait qu'il nous ressemble. »":
+        "« Vincent is a bit like a member of the team. He had to be like us. »",
+    "Akins Anretar, cité dans l'article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été »":
+        "Akins Anretar, quoted in the article « Assistant IA OUIGO : comment Vincent a tenu le choc de l'été » (in French)",
+    "Lire l'article": "Read the article",
     "Aujourd’hui, chez OUIGO, je pilote l’assistant virtuel IA, de ses premiers pas jusqu’à son déploiement dans le tunnel d’achat, sur le web et l’application.":
         "Today, at OUIGO, I manage the AI virtual assistant, from its first steps to its roll-out in the booking journey, on the website and the app.",
     "Depuis septembre 2025, je pilote l’assistant virtuel IA de OUIGO, de ses premiers pas jusqu’à son déploiement dans le tunnel d’achat, sur le web et l’application. Un projet qui accompagne l’entrée de la relation client OUIGO dans l’ère de l’IA.":
